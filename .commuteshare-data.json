@@ -1,0 +1,793 @@
+{
+  "users": [
+    {
+      "_id": "a1695ecb35a0a8cebc89d562",
+      "name": "Arjun Mehta",
+      "email": "arjun.driver@commuteshare.demo",
+      "passwordHash": "$2b$10$R7zn1z2Dt3yOuRITSwdAReaD/CAumKhtS6amT3g5mGeS/v7GA/OAu",
+      "phone": "+91 98450 11223",
+      "role": "driver",
+      "avatarUrl": "/src/assets/images/driver_avatar_arjun_1797252126083.jpg",
+      "preferredLanguage": "en",
+      "preferredTheme": "light",
+      "referralCode": "CS-ARJ101",
+      "walletCredits": 150,
+      "rewardPoints": 620,
+      "rewardTier": "Gold",
+      "emergencyContact": {
+        "name": "Rohan Mehta",
+        "phone": "+91 98450 99881",
+        "relation": "Brother"
+      },
+      "welcomeCouponClaimed": true,
+      "isSuspended": false,
+      "createdAt": "2026-12-14T17:40:48.646Z",
+      "updatedAt": "2026-12-14T17:40:48.646Z"
+    },
+    {
+      "_id": "e5773914408156fc241d12fd",
+      "name": "Priya Nair",
+      "email": "priya.driver@commuteshare.demo",
+      "passwordHash": "$2b$10$R7zn1z2Dt3yOuRITSwdAReaD/CAumKhtS6amT3g5mGeS/v7GA/OAu",
+      "phone": "+91 98801 44556",
+      "role": "driver",
+      "avatarUrl": "/src/assets/images/driver_avatar_priya_1797252127713.jpg",
+      "preferredLanguage": "en",
+      "preferredTheme": "light",
+      "referralCode": "CS-PRI202",
+      "walletCredits": 100,
+      "rewardPoints": 340,
+      "rewardTier": "Silver",
+      "emergencyContact": {
+        "name": "Meera Nair",
+        "phone": "+91 98801 77665",
+        "relation": "Sister"
+      },
+      "welcomeCouponClaimed": true,
+      "isSuspended": false,
+      "createdAt": "2026-12-14T17:40:48.647Z",
+      "updatedAt": "2026-12-14T17:40:48.647Z"
+    },
+    {
+      "_id": "c3a49138c4db17e293080019",
+      "name": "Kavya Rao",
+      "email": "kavya.passenger@commuteshare.demo",
+      "passwordHash": "$2b$10$R7zn1z2Dt3yOuRITSwdAReaD/CAumKhtS6amT3g5mGeS/v7GA/OAu",
+      "phone": "+91 97412 33445",
+      "role": "passenger",
+      "avatarUrl": "",
+      "preferredLanguage": "en",
+      "preferredTheme": "light",
+      "referralCode": "CS-KAV303",
+      "referredBy": "a1695ecb35a0a8cebc89d562",
+      "walletCredits": 50,
+      "rewardPoints": 180,
+      "rewardTier": "Bronze",
+      "emergencyContact": {
+        "name": "Suresh Rao",
+        "phone": "+91 97412 00112",
+        "relation": "Father"
+      },
+      "welcomeCouponClaimed": false,
+      "isSuspended": false,
+      "createdAt": "2026-12-14T17:40:48.648Z",
+      "updatedAt": "2026-12-14T17:40:48.648Z"
+    },
+    {
+      "_id": "cbd2bdf6c214969441425c8e",
+      "name": "karthik g",
+      "email": "karthikg162022@gmail.com",
+      "passwordHash": "$2b$10$2XObNUMdMUXhbQKufkFNSOgix9rH6InDhJynxQ16imbOP7ZwNmwBS",
+      "phone": "6367234538",
+      "phoneNormalized": "6367234538",
+      "role": "passenger",
+      "avatarUrl": "",
+      "preferredLanguage": "en",
+      "preferredTheme": "light",
+      "referralCode": "CS-KAR1ADB",
+      "referredBy": null,
+      "walletCredits": 0,
+      "rewardPoints": 50,
+      "rewardTier": "Bronze",
+      "emergencyContact": {
+        "name": "",
+        "phone": "",
+        "relation": ""
+      },
+      "welcomeCouponClaimed": true,
+      "isSuspended": false,
+      "createdAt": "2026-12-14T17:44:11.774Z",
+      "updatedAt": "2026-12-14T17:45:58.453Z"
+    }
+  ],
+  "drivers": [
+    {
+      "_id": "78c6c8fb5236cb873b0f5b53",
+      "userId": "a1695ecb35a0a8cebc89d562",
+      "licenseNumber": "KA05-20210048912",
+      "dateOfBirth": "1993-06-14",
+      "address": "4th Block, Koramangala, Bengaluru 560034",
+      "verifiedStatus": "approved",
+      "verificationNotes": "Seeded approved commuter partner",
+      "isOnline": true,
+      "availabilityUpdatedAt": "2026-12-14T17:40:48.648Z",
+      "totalTrips": 42,
+      "totalEarnings": 14850,
+      "ratingAverage": 4.9,
+      "ratingCount": 18,
+      "bio": "Daily commuter between Koramangala and Electronic City. Quiet AC cabin, punctual departures.",
+      "liveLocationSharing": false,
+      "lastLocation": {
+        "lat": 12.9352,
+        "lng": 77.6245,
+        "updatedAt": "2026-12-14T17:40:48.648Z"
+      },
+      "createdAt": "2026-12-14T17:40:48.648Z",
+      "updatedAt": "2026-12-14T17:40:48.648Z"
+    },
+    {
+      "_id": "d2ec7305415fca5bdd6005af",
+      "userId": "e5773914408156fc241d12fd",
+      "licenseNumber": "KA03-20200071234",
+      "dateOfBirth": "1995-02-22",
+      "address": "100ft Road, Indiranagar, Bengaluru 560038",
+      "verifiedStatus": "approved",
+      "verificationNotes": "Seeded approved commuter partner",
+      "isOnline": true,
+      "availabilityUpdatedAt": "2026-12-14T17:40:48.648Z",
+      "totalTrips": 29,
+      "totalEarnings": 9420,
+      "ratingAverage": 4.8,
+      "ratingCount": 12,
+      "bio": "Architect commuting from Indiranagar to Whitefield ITPL. EV carpool with clean music.",
+      "liveLocationSharing": false,
+      "lastLocation": {
+        "lat": 12.9784,
+        "lng": 77.6408,
+        "updatedAt": "2026-12-14T17:40:48.648Z"
+      },
+      "createdAt": "2026-12-14T17:40:48.648Z",
+      "updatedAt": "2026-12-14T17:40:48.648Z"
+    }
+  ],
+  "vehicles": [
+    {
+      "_id": "e23994db36504b4786eac025",
+      "driverId": "78c6c8fb5236cb873b0f5b53",
+      "userId": "a1695ecb35a0a8cebc89d562",
+      "vehicleType": "cab",
+      "make": "Tata",
+      "model": "Nexon EV Max",
+      "color": "Intensi-Teal",
+      "plateNumber": "KA05MN4821",
+      "seatsCapacity": 4,
+      "fuelType": "ev",
+      "rcNumber": "RC-KA05-99104821",
+      "rcDetails": "Valid up to 2036 · Private EV Registration",
+      "insuranceNumber": "POL-ACKO-8829104",
+      "insuranceDetails": "Comprehensive Zero-Dep · Acko General Insurance",
+      "insuranceExpiry": "2027-08-15",
+      "createdAt": "2026-12-14T17:40:48.649Z",
+      "updatedAt": "2026-12-14T17:40:48.649Z"
+    },
+    {
+      "_id": "ad2d921f27d5b1a0dc95d5b8",
+      "driverId": "d2ec7305415fca5bdd6005af",
+      "userId": "e5773914408156fc241d12fd",
+      "vehicleType": "cab",
+      "make": "Hyundai",
+      "model": "i20 Asta",
+      "color": "Titan Grey",
+      "plateNumber": "KA03AB7390",
+      "seatsCapacity": 4,
+      "fuelType": "petrol",
+      "rcNumber": "RC-KA03-77417390",
+      "rcDetails": "Valid up to 2035 · Bengaluru East RTO",
+      "insuranceNumber": "POL-HDFC-5530192",
+      "insuranceDetails": "Comprehensive Cover · HDFC ERGO",
+      "insuranceExpiry": "2027-11-20",
+      "createdAt": "2026-12-14T17:40:48.656Z",
+      "updatedAt": "2026-12-14T17:40:48.656Z"
+    }
+  ],
+  "driverdocuments": [],
+  "rides": [
+    {
+      "_id": "daeec9580fa827e5550f774a",
+      "driverId": "a1695ecb35a0a8cebc89d562",
+      "vehicleId": "e23994db36504b4786eac025",
+      "origin": {
+        "name": "Koramangala 4th Block",
+        "address": "Sony World Junction, Bengaluru",
+        "lat": 12.9352,
+        "lng": 77.6245
+      },
+      "destination": {
+        "name": "Electronic City Phase 1",
+        "address": "Infosys Gate 2, Bengaluru",
+        "lat": 12.8452,
+        "lng": 77.6602
+      },
+      "departureDate": "2026-12-14",
+      "departureTime": "08:45",
+      "totalSeats": 3,
+      "availableSeats": 3,
+      "pricePerSeat": 120,
+      "notes": "Leaving strictly on time via Silk Board flyover. Bag space available.",
+      "status": "scheduled",
+      "distanceKm": 10.73,
+      "estimatedMinutes": 28,
+      "co2SavedKg": 1.8,
+      "liveLocation": {
+        "lat": 12.9352,
+        "lng": 77.6245,
+        "sharing": false,
+        "updatedAt": null
+      },
+      "createdAt": "2026-12-14T17:40:48.663Z",
+      "updatedAt": "2026-12-14T17:40:48.663Z"
+    },
+    {
+      "_id": "a953ce4900219bd6f5b589bd",
+      "driverId": "e5773914408156fc241d12fd",
+      "vehicleId": "ad2d921f27d5b1a0dc95d5b8",
+      "origin": {
+        "name": "Indiranagar 100ft Road",
+        "address": "CMH Road Metro Station, Bengaluru",
+        "lat": 12.9784,
+        "lng": 77.6408
+      },
+      "destination": {
+        "name": "Whitefield ITPL",
+        "address": "Ascendas Park Square, Bengaluru",
+        "lat": 12.9855,
+        "lng": 77.7366
+      },
+      "departureDate": "2026-12-14",
+      "departureTime": "09:15",
+      "totalSeats": 3,
+      "availableSeats": 2,
+      "pricePerSeat": 140,
+      "notes": "Direct outer ring / Hoodi corridor. Student friendly.",
+      "status": "scheduled",
+      "distanceKm": 10.41,
+      "estimatedMinutes": 27,
+      "co2SavedKg": 1.8,
+      "liveLocation": {
+        "lat": 12.9784,
+        "lng": 77.6408,
+        "sharing": false,
+        "updatedAt": null
+      },
+      "createdAt": "2026-12-14T17:40:48.669Z",
+      "updatedAt": "2026-12-14T17:40:48.669Z"
+    },
+    {
+      "_id": "a5435049cedd172430a493c1",
+      "driverId": "a1695ecb35a0a8cebc89d562",
+      "vehicleId": "e23994db36504b4786eac025",
+      "origin": {
+        "name": "MG Road Metro",
+        "address": "Anil Kumble Circle, Bengaluru",
+        "lat": 12.9756,
+        "lng": 77.6066
+      },
+      "destination": {
+        "name": "Yelahanka Campus Hub",
+        "address": "MVIT / Reva University Road, Bengaluru",
+        "lat": 13.1007,
+        "lng": 77.5963
+      },
+      "departureDate": "2026-12-15",
+      "departureTime": "08:30",
+      "totalSeats": 3,
+      "availableSeats": 2,
+      "pricePerSeat": 150,
+      "notes": "Morning university express via Hebbal Flyover.",
+      "status": "scheduled",
+      "distanceKm": 13.96,
+      "estimatedMinutes": 35,
+      "co2SavedKg": 2.4,
+      "liveLocation": {
+        "lat": 12.9756,
+        "lng": 77.6066,
+        "sharing": false,
+        "updatedAt": null
+      },
+      "createdAt": "2026-12-14T17:40:48.675Z",
+      "updatedAt": "2026-12-14T17:50:39.531Z"
+    },
+    {
+      "_id": "3163605e3a2602ce3be4d36d",
+      "driverId": "e5773914408156fc241d12fd",
+      "vehicleId": "ad2d921f27d5b1a0dc95d5b8",
+      "origin": {
+        "name": "Jayanagar 4th Block",
+        "address": "Cool Joint Circle, Bengaluru",
+        "lat": 12.925,
+        "lng": 77.5838
+      },
+      "destination": {
+        "name": "Manyata Tech Park",
+        "address": "Nagawara Ring Road, Bengaluru",
+        "lat": 13.0458,
+        "lng": 77.6203
+      },
+      "departureDate": "2026-12-15",
+      "departureTime": "09:00",
+      "totalSeats": 4,
+      "availableSeats": 4,
+      "pricePerSeat": 160,
+      "notes": "AC sedan, verified commuter pool.",
+      "status": "scheduled",
+      "distanceKm": 14,
+      "estimatedMinutes": 35,
+      "co2SavedKg": 2.4,
+      "liveLocation": {
+        "lat": 12.925,
+        "lng": 77.5838,
+        "sharing": false,
+        "updatedAt": null
+      },
+      "createdAt": "2026-12-14T17:40:48.676Z",
+      "updatedAt": "2026-12-14T17:40:48.676Z"
+    },
+    {
+      "_id": "cea98b4b4a3a40b8248db473",
+      "driverId": "a1695ecb35a0a8cebc89d562",
+      "vehicleId": "e23994db36504b4786eac025",
+      "origin": {
+        "name": "HSR Layout Sector 2",
+        "address": "27th Main Road, Bengaluru",
+        "lat": 12.9121,
+        "lng": 77.6446
+      },
+      "destination": {
+        "name": "Electronic City Phase 1",
+        "address": "Wipro Gate, Bengaluru",
+        "lat": 12.8399,
+        "lng": 77.677
+      },
+      "departureDate": "2026-12-12",
+      "departureTime": "09:00",
+      "totalSeats": 3,
+      "availableSeats": 2,
+      "pricePerSeat": 110,
+      "notes": "Completed morning EV ride.",
+      "status": "completed",
+      "distanceKm": 8.76,
+      "estimatedMinutes": 24,
+      "co2SavedKg": 1.5,
+      "liveLocation": {
+        "lat": 12.9121,
+        "lng": 77.6446,
+        "sharing": false,
+        "updatedAt": null
+      },
+      "createdAt": "2026-12-14T17:40:48.676Z",
+      "updatedAt": "2026-12-14T17:40:48.676Z"
+    }
+  ],
+  "shared_rides": [],
+  "shared_ride_bookings": [],
+  "shared_ride_passengers": [],
+  "seat_reservations": [],
+  "booking_status_history": [],
+  "fare_breakdowns": [],
+  "saved_searches": [],
+  "recently_viewed_rides": [],
+  "trip_share_links": [],
+  "sos_alerts": [],
+  "bookings": [
+    {
+      "_id": "ef538ceb02fd074b32b752cb",
+      "rideId": "cea98b4b4a3a40b8248db473",
+      "passengerId": "c3a49138c4db17e293080019",
+      "driverId": "a1695ecb35a0a8cebc89d562",
+      "seatsBooked": 1,
+      "originalAmount": 110,
+      "discountAmount": 0,
+      "pointsRedeemed": 0,
+      "pointsDiscountAmount": 0,
+      "creditsUsed": 0,
+      "finalAmount": 110,
+      "couponCode": null,
+      "status": "completed",
+      "pickupNote": "Near HSR BDA Complex",
+      "passengerLiveLocation": {
+        "lat": null,
+        "lng": null,
+        "sharing": false,
+        "updatedAt": null
+      },
+      "createdAt": "2026-12-14T17:40:48.682Z",
+      "updatedAt": "2026-12-14T17:40:48.682Z"
+    },
+    {
+      "_id": "d9136561cad58704010a0f1a",
+      "rideId": "a5435049cedd172430a493c1",
+      "passengerId": "cbd2bdf6c214969441425c8e",
+      "driverId": "a1695ecb35a0a8cebc89d562",
+      "seatsBooked": 1,
+      "originalAmount": 150,
+      "discountAmount": 0,
+      "pointsRedeemed": 0,
+      "pointsDiscountAmount": 0,
+      "creditsUsed": 0,
+      "finalAmount": 150,
+      "couponCode": null,
+      "status": "pending",
+      "pickupNote": "",
+      "passengerLiveLocation": {
+        "lat": null,
+        "lng": null,
+        "sharing": false,
+        "updatedAt": "2026-12-14T17:45:43.344Z"
+      },
+      "createdAt": "2026-12-14T17:44:26.451Z",
+      "updatedAt": "2026-12-14T17:45:43.344Z"
+    },
+    {
+      "_id": "a0a7bf845c8d87a8b6a742c7",
+      "rideId": "a5435049cedd172430a493c1",
+      "passengerId": "cbd2bdf6c214969441425c8e",
+      "driverId": "a1695ecb35a0a8cebc89d562",
+      "seatsBooked": 1,
+      "originalAmount": 150,
+      "discountAmount": 30,
+      "pointsRedeemed": 0,
+      "pointsDiscountAmount": 0,
+      "creditsUsed": 0,
+      "finalAmount": 120,
+      "couponCode": "WELCOME20",
+      "status": "cancelled",
+      "pickupNote": "",
+      "passengerLiveLocation": {
+        "lat": null,
+        "lng": null,
+        "sharing": false,
+        "updatedAt": null
+      },
+      "createdAt": "2026-12-14T17:45:58.431Z",
+      "updatedAt": "2026-12-14T17:50:39.530Z"
+    },
+    {
+      "_id": "f62d799ac6b7bffaa59ddfb8",
+      "rideId": "a5435049cedd172430a493c1",
+      "passengerId": "cbd2bdf6c214969441425c8e",
+      "driverId": "a1695ecb35a0a8cebc89d562",
+      "seatsBooked": 1,
+      "originalAmount": 150,
+      "discountAmount": 0,
+      "pointsRedeemed": 0,
+      "pointsDiscountAmount": 0,
+      "creditsUsed": 0,
+      "finalAmount": 150,
+      "couponCode": null,
+      "status": "cancelled",
+      "pickupNote": "",
+      "passengerLiveLocation": {
+        "lat": null,
+        "lng": null,
+        "sharing": false,
+        "updatedAt": null
+      },
+      "createdAt": "2026-12-14T17:50:31.356Z",
+      "updatedAt": "2026-12-14T17:50:37.323Z"
+    }
+  ],
+  "coupons": [
+    {
+      "_id": "69ea8e9c4c05ace07dc8dee0",
+      "code": "WELCOME20",
+      "title": "Welcome New Commuter Offer",
+      "description": "Flat 20% off on your first eligible ride booking across any corridor.",
+      "category": "welcome",
+      "discountType": "percentage",
+      "discountValue": 20,
+      "maxDiscount": 80,
+      "minBookingAmount": 50,
+      "startDate": "2026-11-14",
+      "expiryDate": "2027-06-12",
+      "usageLimit": 5000,
+      "usedCount": 15,
+      "onePerUser": true,
+      "isActive": true,
+      "createdAt": "2026-12-14T17:40:48.706Z",
+      "updatedAt": "2026-12-14T17:45:58.445Z"
+    },
+    {
+      "_id": "80971b36c614934ceaff1fcd",
+      "code": "DIWALI25",
+      "title": "Diwali Festival Carpool Bonus",
+      "description": "Celebrate greener festive travel with 25% off up to ₹100.",
+      "category": "diwali",
+      "discountType": "percentage",
+      "discountValue": 25,
+      "maxDiscount": 100,
+      "minBookingAmount": 100,
+      "startDate": "2026-12-09",
+      "expiryDate": "2027-01-28",
+      "usageLimit": 1000,
+      "usedCount": 42,
+      "onePerUser": true,
+      "isActive": true,
+      "createdAt": "2026-12-14T17:40:48.713Z",
+      "updatedAt": "2026-12-14T17:40:48.713Z"
+    },
+    {
+      "_id": "8b83a688d3e3be89503c4cfe",
+      "code": "NEWYEAR15",
+      "title": "New Year Smart Commute Pass",
+      "description": "15% instant savings on all inter-hub morning and evening rides.",
+      "category": "newyear",
+      "discountType": "percentage",
+      "discountValue": 15,
+      "maxDiscount": 75,
+      "minBookingAmount": 80,
+      "startDate": "2026-12-12",
+      "expiryDate": "2027-02-12",
+      "usageLimit": 1500,
+      "usedCount": 19,
+      "onePerUser": false,
+      "isActive": true,
+      "createdAt": "2026-12-14T17:40:48.714Z",
+      "updatedAt": "2026-12-14T17:40:48.714Z"
+    },
+    {
+      "_id": "3a11549d114ccab3a687637f",
+      "code": "WEEKEND50",
+      "title": "Weekend Saver Flat ₹50",
+      "description": "Flat ₹50 off on Saturday & Sunday shared trips above ₹120.",
+      "category": "weekend",
+      "discountType": "fixed",
+      "discountValue": 50,
+      "maxDiscount": 50,
+      "minBookingAmount": 120,
+      "startDate": "2026-12-04",
+      "expiryDate": "2027-03-14",
+      "usageLimit": 800,
+      "usedCount": 27,
+      "onePerUser": false,
+      "isActive": true,
+      "createdAt": "2026-12-14T17:40:48.719Z",
+      "updatedAt": "2026-12-14T17:40:48.719Z"
+    },
+    {
+      "_id": "7a4807bd1cc6ea0683761c0c",
+      "code": "CAMPUS30",
+      "title": "Special Student Campus Offer",
+      "description": "30% off for college commuters heading to university campuses.",
+      "category": "student",
+      "discountType": "percentage",
+      "discountValue": 30,
+      "maxDiscount": 90,
+      "minBookingAmount": 60,
+      "startDate": "2026-12-04",
+      "expiryDate": "2027-04-13",
+      "usageLimit": 2000,
+      "usedCount": 65,
+      "onePerUser": false,
+      "isActive": true,
+      "createdAt": "2026-12-14T17:40:48.719Z",
+      "updatedAt": "2026-12-14T17:40:48.719Z"
+    },
+    {
+      "_id": "0c8352235975b37e48a8d2f4",
+      "code": "MONSOON40",
+      "title": "Monsoon Season Early Bird (Expired)",
+      "description": "Previous seasonal promotion — shown to demonstrate expired coupon validation.",
+      "category": "seasonal",
+      "discountType": "fixed",
+      "discountValue": 40,
+      "maxDiscount": 40,
+      "minBookingAmount": 100,
+      "startDate": "2026-09-15",
+      "expiryDate": "2026-12-09",
+      "usageLimit": 500,
+      "usedCount": 500,
+      "onePerUser": true,
+      "isActive": false,
+      "createdAt": "2026-12-14T17:40:48.724Z",
+      "updatedAt": "2026-12-14T17:40:48.724Z"
+    }
+  ],
+  "couponredemptions": [
+    {
+      "_id": "7d69ec3fcf9fcec7f42827fa",
+      "couponId": "69ea8e9c4c05ace07dc8dee0",
+      "couponCode": "WELCOME20",
+      "userId": "cbd2bdf6c214969441425c8e",
+      "bookingId": "a0a7bf845c8d87a8b6a742c7",
+      "discountAmount": 30,
+      "createdAt": "2026-12-14T17:45:58.431Z",
+      "updatedAt": "2026-12-14T17:45:58.431Z"
+    }
+  ],
+  "referrals": [
+    {
+      "_id": "19ddbbfe1f539d51f6ce71af",
+      "referrerId": "a1695ecb35a0a8cebc89d562",
+      "referredUserId": "c3a49138c4db17e293080019",
+      "referralCode": "CS-ARJ101",
+      "rewardAmount": 50,
+      "status": "credited",
+      "creditedAt": "2026-12-14T17:40:48.698Z",
+      "createdAt": "2026-12-14T17:40:48.698Z",
+      "updatedAt": "2026-12-14T17:40:48.698Z"
+    }
+  ],
+  "rewards": [
+    {
+      "_id": "907ddaef85802765bd9f985c",
+      "userId": "c3a49138c4db17e293080019",
+      "type": "earn",
+      "points": 180,
+      "description": "Completed eco-carpool ride + onboarding bonus",
+      "referenceId": "ef538ceb02fd074b32b752cb",
+      "createdAt": "2026-12-14T17:40:48.699Z",
+      "updatedAt": "2026-12-14T17:40:48.699Z"
+    },
+    {
+      "_id": "2a5e23419d0da63db6ac954b",
+      "userId": "a1695ecb35a0a8cebc89d562",
+      "type": "earn",
+      "points": 620,
+      "description": "Verified EV host milestones & completed trips",
+      "referenceId": "cea98b4b4a3a40b8248db473",
+      "createdAt": "2026-12-14T17:40:48.699Z",
+      "updatedAt": "2026-12-14T17:40:48.699Z"
+    },
+    {
+      "_id": "0ba3da468cd415f399b565f8",
+      "userId": "cbd2bdf6c214969441425c8e",
+      "type": "earn",
+      "points": 50,
+      "description": "Welcome registration bonus points",
+      "referenceId": "cbd2bdf6c214969441425c8e",
+      "createdAt": "2026-12-14T17:44:11.775Z",
+      "updatedAt": "2026-12-14T17:44:11.775Z"
+    }
+  ],
+  "notifications": [
+    {
+      "_id": "6393f8e78a00f9f95ba3e372",
+      "userId": "c3a49138c4db17e293080019",
+      "type": "offer",
+      "title": "Welcome Offer Active: WELCOME20",
+      "message": "Use code WELCOME20 on your next booking for 20% off (up to ₹80).",
+      "isRead": false,
+      "metadata": {
+        "couponCode": "WELCOME20"
+      },
+      "createdAt": "2026-12-14T17:40:48.724Z",
+      "updatedAt": "2026-12-14T17:40:48.724Z"
+    },
+    {
+      "_id": "9f9fcaf2c9220f7f709c5a09",
+      "userId": "c3a49138c4db17e293080019",
+      "type": "referral_reward",
+      "title": "₹50 Referral Credit Added",
+      "message": "You received ₹50 ride credits from your referral milestone.",
+      "isRead": false,
+      "metadata": {
+        "amount": 50
+      },
+      "createdAt": "2026-12-14T17:40:48.731Z",
+      "updatedAt": "2026-12-14T17:40:48.731Z"
+    },
+    {
+      "_id": "347f7b314e39d604222ad089",
+      "userId": "a1695ecb35a0a8cebc89d562",
+      "type": "referral_reward",
+      "title": "Referral Reward Credited",
+      "message": "Kavya Rao completed their first ride! ₹50 has been added to your wallet.",
+      "isRead": false,
+      "metadata": {
+        "amount": 50
+      },
+      "createdAt": "2026-12-14T17:40:48.732Z",
+      "updatedAt": "2026-12-14T17:40:48.732Z"
+    },
+    {
+      "_id": "31d8f943681c7db62561b4cf",
+      "userId": "cbd2bdf6c214969441425c8e",
+      "type": "registration",
+      "title": "Welcome to CommuteShare!",
+      "message": "Your WELCOME20 coupon (20% off first eligible ride) and 50 reward points are ready.",
+      "isRead": false,
+      "metadata": {
+        "couponCode": "WELCOME20"
+      },
+      "createdAt": "2026-12-14T17:44:11.775Z",
+      "updatedAt": "2026-12-14T17:44:11.775Z"
+    },
+    {
+      "_id": "defd4498e21f2f752443121a",
+      "userId": "a1695ecb35a0a8cebc89d562",
+      "type": "booking_request",
+      "title": "New Seat Booking Request",
+      "message": "karthik g requested 1 seat(s) for MG Road Metro → Yelahanka Campus Hub.",
+      "isRead": false,
+      "metadata": {
+        "rideId": "a5435049cedd172430a493c1",
+        "bookingId": "d9136561cad58704010a0f1a"
+      },
+      "createdAt": "2026-12-14T17:44:26.452Z",
+      "updatedAt": "2026-12-14T17:44:26.452Z"
+    },
+    {
+      "_id": "3e31640a3e738623da185297",
+      "userId": "a1695ecb35a0a8cebc89d562",
+      "type": "booking_request",
+      "title": "New Seat Booking Request",
+      "message": "karthik g requested 1 seat(s) for MG Road Metro → Yelahanka Campus Hub.",
+      "isRead": false,
+      "metadata": {
+        "rideId": "a5435049cedd172430a493c1",
+        "bookingId": "a0a7bf845c8d87a8b6a742c7"
+      },
+      "createdAt": "2026-12-14T17:45:58.462Z",
+      "updatedAt": "2026-12-14T17:45:58.462Z"
+    },
+    {
+      "_id": "033015483b0c2044ec68f26a",
+      "userId": "a1695ecb35a0a8cebc89d562",
+      "type": "booking_request",
+      "title": "New Seat Booking Request",
+      "message": "karthik g requested 1 seat(s) for MG Road Metro → Yelahanka Campus Hub.",
+      "isRead": false,
+      "metadata": {
+        "rideId": "a5435049cedd172430a493c1",
+        "bookingId": "f62d799ac6b7bffaa59ddfb8"
+      },
+      "createdAt": "2026-12-14T17:50:31.357Z",
+      "updatedAt": "2026-12-14T17:50:31.357Z"
+    },
+    {
+      "_id": "c23e878cf33ceb61dad2a2cb",
+      "userId": "a1695ecb35a0a8cebc89d562",
+      "type": "ride_cancelled",
+      "title": "Passenger Cancelled Booking",
+      "message": "1 seat(s) released back onto MG Road Metro.",
+      "isRead": false,
+      "metadata": {
+        "bookingId": "f62d799ac6b7bffaa59ddfb8",
+        "rideId": "a5435049cedd172430a493c1"
+      },
+      "createdAt": "2026-12-14T17:50:37.324Z",
+      "updatedAt": "2026-12-14T17:50:37.324Z"
+    },
+    {
+      "_id": "3aef45875a18c6051baa2f11",
+      "userId": "a1695ecb35a0a8cebc89d562",
+      "type": "ride_cancelled",
+      "title": "Passenger Cancelled Booking",
+      "message": "1 seat(s) released back onto MG Road Metro.",
+      "isRead": false,
+      "metadata": {
+        "bookingId": "a0a7bf845c8d87a8b6a742c7",
+        "rideId": "a5435049cedd172430a493c1"
+      },
+      "createdAt": "2026-12-14T17:50:39.531Z",
+      "updatedAt": "2026-12-14T17:50:39.531Z"
+    }
+  ],
+  "reviews": [
+    {
+      "_id": "1312a70642a945fb9da4eba9",
+      "rideId": "cea98b4b4a3a40b8248db473",
+      "bookingId": "ef538ceb02fd074b32b752cb",
+      "reviewerId": "c3a49138c4db17e293080019",
+      "revieweeId": "a1695ecb35a0a8cebc89d562",
+      "reviewerRole": "passenger",
+      "rating": 5,
+      "comment": "Super smooth EV ride, arrived right on time and very safe driving!",
+      "createdAt": "2026-12-14T17:40:48.690Z",
+      "updatedAt": "2026-12-14T17:40:48.690Z"
+    }
+  ],
+  "reports": [],
+  "contactmessages": [],
+  "systemconfigs": []
+}
